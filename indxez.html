@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جامعة القادسية - صرح العلم والمعرفة</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Amiri:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar glass">
+        <div class="container">
+            <div class="nav-brand">
+                <svg width="30" height="30" viewBox="0 0 40 40" fill="none" style="margin-left: 10px;">
+                    <path d="M12 20h16M20 12v16" stroke="currentColor" stroke-width="3"/>
+                </svg>
+                <span>جامعة القادسية</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">الرئيسية</a></li>
+                <li><a href="#colleges">الكليات</a></li>
+                <li><a href="#about">عن الجامعة</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="جامعة القادسيه.jpg" alt="صورة جامعة القادسية">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">جامعة القادسية: منارة العلم والمعرفة</h1>
+            <p class="hero-subtitle">انطلق في رحلتك الأكاديمية نحو مستقبل مشرق</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary float-effect hover-lift" onclick="document.getElementById('colleges').scrollIntoView({behavior: 'smooth'})">اكتشف الكليات</button>
+                <button class="btn btn-secondary float-effect hover-lift" onclick="alert('خدمة الخريطة قيد التطوير')">شاهد الموقع</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="collection" id="colleges">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" style="text-align: center; color: var(--accent-primary);">كليات جامعة القادسية</h2>
+                <p class="section-subtitle" style="text-align: center;">اختر مسارك الأكاديمي من بين مجموعة متنوعة من الكليات</p>
+            </div>
+            <div class="car-grid">
+                <div class="car-card college-card hover-lift" data-college-id="cs-it">
+                    <div class="car-image"><img src="علوم حاسوب 0.jpg" alt="كلية علوم الحاسوب وتكنولوجيا المعلومات"></div>
+                    <div class="car-info">
+                        <h3 class="car-name">كلية علوم الحاسوب وتكنولوجيا المعلومات</h3>
+                        <p class="car-description">الريادة في مجالات التقنيات المتقدمة والأمن السيبراني والأنظمة الذكية.</p>
+                        <button class="btn btn-primary toggle-departments-btn">عرض الأقسام</button>
+                        <div class="department-list-container">
+                            <ul class="department-list">
+                                <li class="dep-item">
+                                    <span class="dep-name">علوم حاسوب:</span>
+                                    <span class="dep-summary">دراسة الخوارزميات، وهندسة البرمجيات، وتطوير التطبيقات المتقدمة.</span>
+                                </li>
+                                <li class="dep-item">
+                                    <span class="dep-name">نظم معلومات الحاسوبية:</span>
+                                    <span class="dep-summary">تركيز على تحليل البيانات وتصميم النظم الإدارية واستراتيجيات الأعمال.</span>
+                                </li>
+                                <li class="dep-item">
+                                    <span class="dep-name">الأنظمة الطبية الذكية:</span>
+                                    <span class="dep-summary">تطبيق الذكاء الاصطناعي والتقنيات الحاسوبية في تشخيص وعلاج الأمراض.</span>
+                                </li>
+                                <li class="dep-item">
+                                    <span class="dep-name">الأمن السيبراني:</span>
+                                    <span class="dep-summary">حماية الشبكات، ونظم المعلومات، والبيانات من الهجمات والاختراقات الإلكترونية.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <a href="https://cm.qu.edu.iq/" target="_blank" class="btn btn-external">الموقع الرسمي للكلية 🌐</a>
+                    </div>
+                </div>
+                <div class="car-card college-card hover-lift" data-college-id="med">
+                    <div class="car-image"><img src="طب1.jpg" alt="كلية الطب"></div>
+                    <div class="car-info">
+                        <h3 class="car-name">كلية الطب</h3>
+                        <p class="car-description">تأهيل أطباء أكفاء لخدمة المجتمع بأعلى المعايير الصحية.</p>
+                        <button class="btn btn-primary toggle-departments-btn">عرض الأقسام</button>
+                        <div class="department-list-container">
+                            <ul class="department-list">
+                                <li class="dep-item">
+                                    <span class="dep-name">الطب الباطني:</span>
+                                    <span class="dep-summary">تشخيص وعلاج الأمراض التي تصيب الأعضاء الداخلية دون جراحة.</span>
+                                </li>
+                                <li class="dep-item">
+                                    <span class="dep-name">الجراحة:</span>
+                                    <span class="dep-summary">تخصص في إجراء العمليات الجراحية لمختلف أعضاء الجسم.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <a href="https://med.qu.edu.iq/" target="_blank" class="btn btn-external">الموقع الرسمي للكلية 🌐</a>
+                    </div>
+                </div>
+                <div class="car-card college-card hover-lift" data-college-id="pharmacy">
+                    <div class="car-image"><img src="صيدله.jpg" alt="كلية الصيدلة"></div>
+                    <div class="car-info">
+                        <h3 class="car-name">كلية الصيدلة</h3>
+                        <p class="car-description">صناعة الدواء والتحليل المخبري وتوفير الرعاية الصحية الصيدلانية.</p>
+                        <button class="btn btn-primary toggle-departments-btn">عرض الأقسام</button>
+                        <div class="department-list-container">
+                            <ul class="department-list">
+                                <li class="dep-item">
+                                    <span class="dep-name">الصيدلة السريرية:</span>
+                                    <span class="dep-summary">تطبيق المعرفة الصيدلانية لتقديم الرعاية المباشرة للمرضى.</span>
+                                </li>
+                                <li class="dep-item">
+                                    <span class="dep-name">الكيمياء الصيدلانية:</span>
+                                    <span class="dep-summary">دراسة وتطوير المركبات الكيميائية المستخدمة في العقاقير.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <a href="https://ph.qu.edu.iq/" target="_blank" class="btn btn-external">الموقع الرسمي للكلية 🌐</a>
+                    </div>
+                </div>
+                <div class="car-card college-card hover-lift" data-college-id="dentistry">
+                    <div class="car-image"><img src="اسنان.jpg" alt="كلية طب الأسنان"></div>
+                    <div class="car-info">
+                        <h3 class="car-name">كلية طب الأسنان</h3>
+                        <p class="car-description">التخصص في جراحة الفم والأسنان وتقويمها وعلاج أمراضها.</p>
+                        <button class="btn btn-primary toggle-departments-btn">عرض الأقسام</button>
+                        <div class="department-list-container">
+                            <ul class="department-list">
+                                <li class="dep-item">
+                                    <span class="dep-name">جراحة الفم:</span>
+                                    <span class="dep-summary">إجراء العمليات الجراحية للفم والفكين والوجه.</span>
+                                </li>
+                                <li class="dep-item">
+                                    <span class="dep-name">تقويم الأسنان:</span>
+                                    <span class="dep-summary">تصحيح وضع الأسنان غير المنتظم والفكين.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <a href="https://den.qu.edu.iq/" target="_blank" class="btn btn-external">الموقع الرسمي للكلية 🌐</a>
+                    </div>
+                </div>
+                <div class="car-card college-card hover-lift" data-college-id="nursing">
+                    <div class="car-image"><img src="تمريض.jpg" alt="كلية التمريض"></div>
+                    <div class="car-info">
+                        <h3 class="car-name">كلية التمريض</h3>
+                        <p class="car-description">تدريب كوادر تمريضية متخصصة لتقديم الرعاية المباشرة للمرضى.</p>
+                        <button class="btn btn-primary toggle-departments-btn">عرض الأقسام</button>
+                        <div class="department-list-container">
+                            <ul class="department-list">
+                                <li class="dep-item">
+                                    <span class="dep-name">تمريض البالغين:</span>
+                                    <span class="dep-summary">العناية بالمرضى في مرحلة الشباب والكهولة والمصابين بأمراض مزمنة.</span>
+                                </li>
+                                <li class="dep-item">
+                                    <span class="dep-name">تمريض الأم والطفل:</span>
+                                    <span class="dep-summary">تقديم الرعاية للأمهات الحوامل والأطفال الرضع.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <a href="https://nursing.qu.edu.iq/" target="_blank" class="btn btn-external">الموقع الرسمي للكلية 🌐</a>
+                    </div>
+                </div>
+                <div class="car-card college-card hover-lift" data-college-id="vet-med">
+                    <div class="car-image"><img src="طب بيطري.jpg" alt="كلية الطب البيطري"></div>
+                    <div class="car-info">
+                        <h3 class="car-name">كلية الطب البيطري</h3>
+                        <p class="car-description">تهدف إلى الحفاظ على صحة الحيوان والرقابة الصحية على المنتجات الحيوانية.</p>
+                        <button class="btn btn-primary toggle-departments-btn">عرض الأقسام</button>
+                        <div class="department-list-container">
+                            <ul class="department-list">
+                                <li class="dep-item">
+                                    <span class="dep-name">الأمراض الباطنية:</span>
+                                    <span class="dep-summary">تشخيص وعلاج أمراض الحيوانات المختلفة دون جراحة.</span>
+                                </li>
+                                <li class="dep-item">
+                                    <span class="dep-name">الجراحة والتوليد:</span>
+                                    <span class="dep-summary">إجراء العمليات الجراحية وعمليات الولادة للحيوانات.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <a href="https://vm.qu.edu.iq/" target="_blank" class="btn btn-external">الموقع الرسمي للكلية 🌐</a>
+                    </div>
+                </div>
+                <div class="car-card college-card hover-lift" data-college-id="eng">
+                    <div class="car-image"><img src="هندسه6.jpg" alt="كلية الهندسة"></div>
+                    <div class="car-info">
+                        <h3 class="car-name">كلية الهندسة</h3>
+                        <p class="car-description">تخصصات متنوعة في المدنية، والمعمارية، والميكانيك.</p>
+                        <button class="btn btn-primary toggle-departments-btn">عرض الأقسام</button>
+                        <div class="department-list-container">
+                            <ul class="department-list">
+                                <li class="dep-item">
+                                    <span class="dep-name">الهندسة المدنية:</span>
+                                    <span class="dep-summary">تصميم وبناء الجسور، الطرق، والمباني الكبيرة.</span>
+                                </li>
+                                <li class="dep-item">
+                                    <span class="dep-name">الهندسة الكهربائية:</span>
+                                    <span class="dep-summary">تصميم وتطوير الأنظمة الكهربائية والإلكترونية.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <a href="https://eng.qu.edu.iq/" target="_blank" class="btn btn-external">الموقع الرسمي للكلية 🌐</a>
+                    </div>
+                </div>
+                <div class="car-card college-card hover-lift" data-college-id="science">
+                    <div class="car-image"><img src="علوم2.jpg" alt="كلية العلوم"></div>
+                    <div class="car-info">
+                        <h3 class="car-name">كلية العلوم</h3>
+                        <p class="car-description">الفيزياء، الكيمياء، وعلوم الحياة، أساس التقدم العلمي.</p>
+                        <button class="btn btn-primary toggle-departments-btn">عرض الأقسام</button>
+                        <div class="department-list-container">
+                            <ul class="department-list">
+                                <li class="dep-item">
+                                    <span class="dep-name">الكيمياء:</span>
+                                    <span class="dep-summary">دراسة المادة وتكوينها وتفاعلاتها وتطبيقاتها الصناعية.</span>
+                                </li>
+                                <li class="dep-item">
+                                    <span class="dep-name">علوم الحياة:</span>
+                                    <span class="dep-summary">دراسة الكائنات الحية وتفاعلها مع بيئتها.</span>
+                                </li>
+                                <li class="dep-item">
+                                    <span class="dep-name">تحليلات مرضيه</span>
+                                    <span class="dep-summary">يدرس علم الدم وعلوم الاحياء الدقيقه وعلم المناعه وعل الامراض  هذه القسم هو عين المختبريه للطبيب تزوده بالبيانات الدقيقه التي لايمكن رؤيتها.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <a href="https://sc.qu.edu.iq/" target="_blank" class="btn btn-external">الموقع الرسمي للكلية 🌐</a>
+                    </div>
+                </div>
+                <div class="car-card college-card hover-lift" data-college-id="mgt-econ">
+                    <div class="car-image"><img src="الادراه9.jpg" alt="كلية الإدارة والاقتصاد"></div>
+                    <div class="car-info">
+                        <h3 class="car-name">كلية الإدارة والاقتصاد</h3>
+                        <p class="car-description">تخصصات الإدارة، المحاسبة، والإحصاء لبناء القادة الاقتصاديين.</p>
+                        <button class="btn btn-primary toggle-departments-btn">عرض الأقسام</button>
+                        <div class="department-list-container">
+                            <ul class="department-list">
+                                <li class="dep-item">
+                                    <span class="dep-name">الإحصاء:</span>
+                                    <span class="dep-summary">تحليل البيانات واستخدامها في اتخاذ القرارات الإدارية والاقتصادية.</span>
+                                </li>
+                                <li class="dep-item">
+                                    <span class="dep-name">العلوم المالية:</span>
+                                    <span class="dep-summary">دراسة الأسواق المالية، الاستثمار، وإدارة المخاطر.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <a href="https://ade.qu.edu.iq/" target="_blank" class="btn btn-external">الموقع الرسمي للكلية 🌐</a>
+                    </div>
+                </div>
+                <div class="car-card college-card hover-lift" data-college-id="law">
+                    <div class="car-image"><img src="قانون8.jpg" alt="كلية القانون"></div>
+                    <div class="car-info">
+                        <h3 class="car-name">كلية القانون</h3>
+                        <p class="car-description">إعداد كوادر قانونية متخصصة ومؤهلة لسوق العمل العدلي.</p>
+                        <button class="btn btn-primary toggle-departments-btn">عرض الأقسام</button>
+                        <div class="department-list-container">
+                            <ul class="department-list">
+                                <li class="dep-item">
+                                    <span class="dep-name">القانون الخاص:</span>
+                                    <span class="dep-summary">دراسة العلاقات بين الأفراد (مثل العقود والأحوال الشخصية).</span>
+                                </li>
+                                <li class="dep-item">
+                                    <span class="dep-name">القانون العام:</span>
+                                    <span class="dep-summary">دراسة العلاقات التي تكون الدولة طرفًا فيها (مثل القانون الجنائي).</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <a href="https://law.qu.edu.iq/" target="_blank" class="btn btn-external">الموقع الرسمي للكلية 🌐</a>
+                    </div>
+                </div>
+                <div class="car-card college-card hover-lift" data-college-id="education">
+                    <div class="car-image"><img src="تربيه.jpg" alt="كلية التربية"></div>
+                    <div class="car-info">
+                        <h3 class="car-name">كلية التربية</h3>
+                        <p class="car-description">إعداد الكوادر التدريسية لجميع المراحل التعليمية.</p>
+                        <button class="btn btn-primary toggle-departments-btn">عرض الأقسام</button>
+                        <div class="department-list-container">
+                            <ul class="department-list">
+                                <li class="dep-item">
+                                    <span class="dep-name">علوم اللغة:</span>
+                                    <span class="dep-summary">تدريس طرق تدريس اللغات المختلفة وعلومها.</span>
+                                </li>
+                                <li class="dep-item">
+                                    <span class="dep-name">التاريخ:</span>
+                                    <span class="dep-summary">إعداد مدرسين وباحثين في مجال التاريخ والحضارات.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <a href="https://edu.qu.edu.iq/" target="_blank" class="btn btn-external">الموقع الرسمي للكلية 🌐</a>
+                    </div>
+                </div>
+
+                <div class="car-card college-card hover-lift" data-college-id="sport-edu">
+                    <div class="car-image"><img src="رياضه.jpg" alt="كلية التربية البدنية"></div>
+                    <div class="car-info">
+                        <h3 class="car-name">كلية التربية البدنية وعلوم الرياضة</h3>
+                        <p class="car-description">تأهيل المدربين والمعلمين في المجالات الرياضية والصحية.</p>
+                        <button class="btn btn-primary toggle-departments-btn">عرض الأقسام</button>
+                        <div class="department-list-container">
+                            <ul class="department-list">
+                                <li class="dep-item">
+                                    <span class="dep-name">العلوم الرياضية:</span>
+                                    <span class="dep-summary">دراسة فسيولوجيا الرياضة والتغذية والتأهيل البدني.</span>
+                                </li>
+                                <li class="dep-item">
+                                    <span class="dep-name">التدريب الرياضي:</span>
+                                    <span class="dep-summary">إعداد مدربين محترفين في مختلف الألعاب الرياضية.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <a href="https://spo.qu.edu.iq/" target="_blank" class="btn btn-external">الموقع الرسمي للكلية 🌐</a>
+                    </div>
+                </div>
+
+                <div class="car-card college-card hover-lift" data-college-id="fine-arts">
+                    <div class="car-image"><img src="فنون.jpg" alt="كلية الفنون الجميلة"></div>
+                    <div class="car-info">
+                        <h3 class="car-name">كلية الفنون الجميلة</h3>
+                        <p class="car-description">تخصصات الرسم، النحت، التصميم، والمسرح.</p>
+                        <button class="btn btn-primary toggle-departments-btn">عرض الأقسام</button>
+                        <div class="department-list-container">
+                            <ul class="department-list">
+                                <li class="dep-item">
+                                    <span class="dep-name">الفنون التشكيلية:</span>
+                                    <span class="dep-summary">دراسة وتقنيات الرسم والتصوير والنحت.</span>
+                                </li>
+                                <li class="dep-item">
+                                    <span class="dep-name">التصميم:</span>
+                                    <span class="dep-summary">إعداد مصممين في المجالات الجرافيكية والصناعية.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <a href="https://fa.qu.edu.iq/" target="_blank" class="btn btn-external">الموقع الرسمي للكلية 🌐</a>
+                    </div>
+                </div>
+                <div class="car-card college-card hover-lift" data-college-id="arts">
+                    <div class="car-image"><img src="اداب.jpg" alt="كلية الآداب"></div>
+                    <div class="car-info">
+                        <h3 class="car-name">كلية الآداب</h3>
+                        <p class="car-description">دراسة اللغة والتاريخ والجغرافيا والعلوم الإنسانية.</p>
+                        <button class="btn btn-primary toggle-departments-btn">عرض الأقسام</button>
+                        <div class="department-list-container">
+                            <ul class="department-list">
+                                <li class="dep-item">
+                                    <span class="dep-name">اللغة العربية:</span>
+                                    <span class="dep-summary">دراسة النحو والصرف والأدب والنقد.</span>
+                                </li>
+                                <li class="dep-item">
+                                    <span class="dep-name">الجغرافيا:</span>
+                                    <span class="dep-summary">دراسة الظواهر الطبيعية والبشرية وتفاعلاتها المكانية.</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <a href="https://art.qu.edu.iq/" target="_blank" class="btn btn-external">الموقع الرسمي للكلية 🌐</a>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title" style="color: var(--text-primary);">نظرة عن قرب</h2>
+                    <p style="font-size: 1.1rem; color: var(--text-secondary);">تأسست **جامعة القادسية** في محافظة الديوانية لتبدأ مسيرتها الأكاديمية كصرح علمي شامخ. تهدف الجامعة إلى تقديم تعليم عالٍ ذي جودة متميزة، والمساهمة الفاعلة في البحث العلمي وخدمة المجتمع العراقي. تسعى الجامعة لترسيخ قيم النزاهة والريادة، وتخريج كوادر قادرة على المنافسة في سوق العمل العالمي.</p>
+                </div>
+                
+                <div class="about-extra-items">
+                    <div class="about-item-card float-effect hover-lift" style="animation-delay: 0s;">
+                        <div class="info-icon">🏛️</div>
+                        <h3>قاعة نيبور الكبرى</h3>
+                        <p>أكبر قاعة للمؤتمرات والاحتفالات في الجامعة، تستضيف الفعاليات الرسمية والأكاديمية الكبرى.</p>
+                    </div>
+                    <div class="about-item-card float-effect hover-lift" style="animation-delay: 0.5s;">
+                        <div class="info-icon">💻</div>
+                        <h3>مركز الحاسبات</h3>
+                        <p>يُعنى بتطوير البنية التحتية التكنولوجية وإدارة الشبكات والخدمات الإلكترونية للطلبة والموظفين.</p>
+                        <a href="https://cc.qu.edu.iq/">صفحة المركز</a>
+                    </div>
+                    <div class="about-item-card float-effect hover-lift" style="animation-delay: 1s;">
+                        <div class="info-icon">📚</div>
+                        <h3>المكتبة المركزية</h3>
+                        <p>مخزن المعرفة، يضم آلاف الكتب والمراجع والمصادر العلمية لخدمة البحث العلمي.</p>
+                        <a href="https://library.qu.edu.iq/">صفحة المكتبة</a>
+                    </div>
+                </div>
+                <div class="programmer-credit">
+                    <h3 class="credit-title">✨ تصميم وتطوير الموقع بواسطة:</h3>
+                    <div class="programmer-names">
+                        <span class="programmer-name">زهراء عدنان سعدي عبد</span>
+                        <span class="programmer-separator">|</span>
+                        <span class="programmer-name">زهراء صلاح مهدي كرم</span>
+                    </div>
+                </div>
+                </div>
+        </div>
+    </section>
+    
+    <script>
+        // Smooth scrolling 
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+        
+        // Navbar scroll effect 
+        const navbar = document.querySelector('.navbar');
+        
+        window.addEventListener('scroll', () => {
+            const currentScroll = window.pageYOffset;
+            const navBg = currentScroll > 100 ? 'rgba(255, 255, 255, 0.95)' : 'rgba(255, 255, 255, 0.85)';
+            navbar.style.background = navBg;
+        });
+        
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.college-card, .about-item-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(el);
+        });
+
+        // 🌟 New Functionality: Toggle Department List Visibility 🌟
+        document.querySelectorAll('.toggle-departments-btn').forEach(button => {
+            button.addEventListener('click', function(e) {
+                e.preventDefault();
+                const collegeInfo = this.closest('.car-info');
+                const departmentListContainer = collegeInfo.querySelector('.department-list-container');
+                
+                // Toggle display
+                if (departmentListContainer.style.maxHeight && departmentListContainer.style.maxHeight !== '0px') {
+                    departmentListContainer.style.maxHeight = '0';
+                    this.textContent = 'عرض الأقسام';
+                    collegeInfo.classList.remove('departments-active');
+                } else {
+                    // Set max height dynamically to allow smooth transition
+                    departmentListContainer.style.maxHeight = departmentListContainer.scrollHeight + 30 + "px"; // +30px buffer
+                    this.textContent = 'إخفاء الأقسام';
+                    collegeInfo.classList.add('departments-active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
